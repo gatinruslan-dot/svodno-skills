@@ -1,4 +1,4 @@
-# Svodno Finance MCP & Agent Skill (`svodno-skills`)
+# <img src="assets/mcp-icon.svg" alt="Svodno" width="32" height="32" align="top" /> Svodno Finance MCP & Agent Skill (`svodno-skills`)
 
 Official agent skill (`SKILL.md`) and remote **Model Context Protocol (MCP)** server manifests for **[Svodno](https://svodno.ai)** ([svodno.com](https://svodno.com)), a management accounting, FP&A, and treasury platform for growing businesses and multi-entity groups.
 
