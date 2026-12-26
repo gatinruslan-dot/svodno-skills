@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.svodno/svodno",
+  "title": "Svodno Finance MCP",
+  "description": "Full management accounting & treasury MCP: Cash Flow, P&L, Balance Sheet, scenarios, guarded actions",
+  "version": "1.0.0",
+  "websiteUrl": "https://svodno.ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.svodno.ai/mcp/"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://mcp.svodno.ai/mcp-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/gatinruslan-dot/svodno-skills",
+    "source": "github"
+  }
+}

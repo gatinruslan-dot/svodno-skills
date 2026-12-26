@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.svodno/svodno-read",
+  "title": "Svodno Finance MCP (Read-Only)",
+  "description": "Live Cash Flow, P&L, Balance Sheet, 0 DIFF audit reconciliations, and treasury (24 read-only tools)",
+  "version": "1.0.0",
+  "websiteUrl": "https://svodno.ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.svodno.ai/mcp-read/"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://mcp.svodno.ai/mcp-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/gatinruslan-dot/svodno-skills",
+    "source": "github"
+  }
+}

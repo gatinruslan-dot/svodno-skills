@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+
+  <defs>
+    
+    <radialGradient id="bgDark" cx="32%" cy="22%" r="92%">
+      <stop offset="0%" stop-color="#1E1E1E"></stop>
+      <stop offset="55%" stop-color="#0F0F0F"></stop>
+      <stop offset="100%" stop-color="#050505"></stop>
+    </radialGradient>
+
+    
+    <linearGradient id="glossDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"></stop>
+      <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0.02"></stop>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"></stop>
+    </linearGradient>
+
+    
+    <linearGradient id="letterWhite" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"></stop>
+      <stop offset="55%" stop-color="#F2F2F2"></stop>
+      <stop offset="100%" stop-color="#D8D8D8"></stop>
+    </linearGradient>
+
+    
+    <radialGradient id="amberDot" cx="38%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#FFF0C0"></stop>
+      <stop offset="30%" stop-color="#F8D070"></stop>
+      <stop offset="70%" stop-color="#E0A040"></stop>
+      <stop offset="100%" stop-color="#A85F22"></stop>
+    </radialGradient>
+
+    
+    <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F0B040" stop-opacity="0.80"></stop>
+      <stop offset="35%" stop-color="#E0A040" stop-opacity="0.40"></stop>
+      <stop offset="70%" stop-color="#E09020" stop-opacity="0.15"></stop>
+      <stop offset="100%" stop-color="#E08000" stop-opacity="0"></stop>
+    </radialGradient>
+
+    
+    <clipPath id="iconClipDark">
+      <rect x="0" y="0" width="256" height="256" rx="56" ry="56"></rect>
+    </clipPath>
+  </defs>
+
+  
+  <rect x="0" y="0" width="256" height="256" rx="56" ry="56" fill="url(#bgDark)"></rect>
+
+  
+  <circle cx="180" cy="200" r="44" fill="url(#amberGlow)"></circle>
+
+  
+  <g transform="translate(108 144) scale(0.115 -0.115) translate(-618 -540)">
+    <path fill="url(#letterWhite)" fill-rule="evenodd" d="M617 -30Q455 -30 334.0 43.0Q213 116 146.5 244.5Q80 373 80 540Q80 710 148.0 838.0Q216 966 337.0 1038.0Q458 1110 617 1110Q780 1110 901.0 1037.0Q1022 964 1089.0 835.5Q1156 707 1156 540Q1156 372 1088.5 243.5Q1021 115 900.0 42.5Q779 -30 617 -30ZM617 196Q761 196 831.0 292.0Q901 388 901 540Q901 697 830.0 790.5Q759 884 617 884Q520 884 457.5 840.5Q395 797 365.0 719.5Q335 642 335 540Q335 383 406.5 289.5Q478 196 617 196Z"></path>
+    <path fill="url(#letterWhite)" d="M712 1235H529L683 1605H866Z"></path>
+  </g>
+
+  
+  <circle cx="180" cy="200" r="14" fill="url(#amberDot)"></circle>
+  
+  <ellipse cx="176.5" cy="196" rx="4.2" ry="2.6" fill="#FFFFFF" fill-opacity="0.55"></ellipse>
+
+  
+  <g clip-path="url(#iconClipDark)">
+    <ellipse cx="128" cy="-10" rx="170" ry="80" fill="url(#glossDark)"></ellipse>
+  </g>
+
+  
+  <rect x="0.5" y="0.5" width="255" height="255" rx="55.5" ry="55.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"></rect>
+</svg>
