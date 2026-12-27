@@ -71,7 +71,7 @@ codex mcp login svodno
 ## Links & Documentation
 
 - AI Ecosystem: [https://svodno.ai](https://svodno.ai)
-- Platform & Documentation: [https://svodno.com](https://svodno.com) · [AI Analyst](https://svodno.com/ai/) · [API & Security](https://svodno.com/api/)
+- Platform & Documentation: [https://svodno.com](https://svodno.com) · [MCP Connector](https://svodno.com/mcp/) · [AI Analyst](https://svodno.com/ai/) · [API & Security](https://svodno.com/api/)
 - Agent Self-Setup Guides: [mcp-read/setup.md](https://mcp.svodno.ai/mcp-read/setup.md) · [mcp/setup.md](https://mcp.svodno.ai/mcp/setup.md)
 - Discovery Metadata: [OAuth Authorization Server](https://mcp.svodno.ai/.well-known/oauth-authorization-server) · [MCP Card](https://svodno.com/.well-known/mcp.json) · [A2A Agent Card](https://svodno.com/.well-known/agent-card.json)
 - Legal: [Privacy Policy](https://svodno.com/privacy/) · [Terms of Service](https://svodno.com/offer/)
